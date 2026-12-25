@@ -55,8 +55,6 @@ nav a:hover{color:var(--text)}
 
 .compare{display:grid;grid-template-columns:.8fr 1.655fr .707fr;column-gap:clamp(1.25rem,2.4vw,1.75rem);margin-top:3rem}
 .good{grid-column:span 2;display:grid;grid-template-columns:subgrid;align-content:start}
-.good figcaption{grid-column:1/-1}
-.compare figcaption{margin-top:1.9rem}
 .shot{position:relative}
 .shot img{width:100%;border-radius:12px}
 .bad img{filter:saturate(.55) brightness(.72)}
@@ -65,7 +63,6 @@ nav a:hover{color:var(--text)}
 .tick{position:absolute;right:-12px;bottom:-20px;width:clamp(56px,5.6vw,72px);height:auto;pointer-events:none;filter:drop-shadow(0 6px 16px rgb(3 10 28/.6))}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px}
 figcaption{margin-top:1.1rem;color:var(--soft);font-size:1.05rem;line-height:1.5}
-figcaption b{display:block;color:var(--text);font-size:1.2rem;font-weight:650}
 
 .growth{display:grid;grid-template-columns:1.62fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
 .growth .insights{margin-top:2.5rem}
@@ -102,7 +99,6 @@ dialog button{position:fixed;top:1rem;right:1rem;padding:.65rem 1.1rem;border:0;
   .compare{row-gap:3.5rem}
   .hero>img{max-width:460px}
   .good{grid-column:auto;grid-template-columns:1fr;row-gap:2.5rem}
-  .good figcaption{margin-top:0}
   .bad,.menu{max-width:340px}
   .tick{right:-6px}
   .phone{justify-self:start;max-width:320px}
@@ -143,7 +139,6 @@ dialog button{position:fixed;top:1rem;right:1rem;padding:.65rem 1.1rem;border:0;
           <img src="assets/before-lazy-ai.webp" width="1000" height="1250" loading="lazy" alt="A cluttered, over-processed AI-style food menu, crossed out with a red X">
           <svg class="cross" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" style="stroke-width:20px" d="M4 3 97 98M96 4 3 97"/></svg>
         </div>
-        <figcaption><b>What clients don't want</b>Over-processed food, crowded text, no clear brand.</figcaption>
       </figure>
       <figure class="good">
         <div class="shot">
@@ -154,7 +149,6 @@ dialog button{position:fixed;top:1rem;right:1rem;padding:.65rem 1.1rem;border:0;
           <button class="zoom" type="button" data-full="assets/mokatkat-menu-full.webp" aria-label="Enlarge the Mokatkat Coffee menu"><img src="assets/mokatkat-menu.webp" width="900" height="1273" loading="lazy" alt="Mokatkat Coffee menu with matching photos and prices for coffee, specialty and non-coffee drinks"></button>
           <svg class="tick" viewBox="0 0 96 96" role="img" aria-label="Check mark"><circle cx="48" cy="48" r="46" fill="#22c971"/><path d="M27 50 42 65 70 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
-        <figcaption><b>What I can provide</b>Scalable and editable images based on your branding, fast turn-around times.</figcaption>
       </figure>
     </div>
   </section>
@@ -173,7 +167,7 @@ dialog button{position:fixed;top:1rem;right:1rem;padding:.65rem 1.1rem;border:0;
 
   <section class="motion">
     <div>
-      <h2>Smooth motion graphics and animation ✨</h2>
+      <h2>Custom motion graphics and animation ✨</h2>
       <p class="lead">Vertical promo videos made for the feed, with animated text, app screens and a clear call to action.</p>
     </div>
     <div class="reels">
@@ -188,7 +182,7 @@ dialog button{position:fixed;top:1rem;right:1rem;padding:.65rem 1.1rem;border:0;
     <ul class="clients">
       <li><div class="logo" style="background:#fff"><img src="assets/client-goldcleats.webp" width="108" height="108" loading="lazy" alt=""></div><p>GoldCleats Player App</p></li>
       <li><div class="logo" style="background:#000"><img src="assets/client-aaf.webp" width="116" height="116" loading="lazy" alt="" style="border-radius:50%"></div><p>AAF Management</p></li>
-      <li><div class="logo" style="background:#040f0a"><img src="assets/client-magnet.webp" width="190" height="101" loading="lazy" alt=""></div><p>Magnet</p></li>
+      <li><div class="logo" style="background:#040f0a"><img src="assets/client-magnet-logo.webp" width="119" height="81" loading="lazy" alt=""></div><p>Magnet</p></li>
       <li><div class="logo" style="background:#fff"><img src="assets/client-mokatkat.webp" width="176" height="73" loading="lazy" alt=""></div><p>Mokatkat Coffee</p></li>
       <li><div class="logo"><img src="assets/client-diamandi.webp" width="400" height="400" loading="lazy" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%"></div><p>Diamandi Devereaux</p></li>
     </ul>
