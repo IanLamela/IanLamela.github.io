@@ -57,9 +57,7 @@ nav a:hover{color:var(--text)}
 .good{grid-column:span 2;display:grid;grid-template-columns:subgrid;align-content:start}
 .shot{position:relative}
 .shot img{width:100%;border-radius:12px}
-.bad img{filter:saturate(.55) brightness(.72)}
-.cross{position:absolute;inset:7%;width:86%;height:86%;overflow:visible}
-.cross path{fill:none;stroke:var(--no);stroke-width:9;stroke-linecap:round}
+.bad img{filter:saturate(.75) brightness(.85)}
 .tick{position:absolute;right:-12px;bottom:-20px;width:clamp(56px,5.6vw,72px);height:auto;pointer-events:none;filter:drop-shadow(0 6px 16px rgb(3 10 28/.6))}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px}
 figcaption{margin-top:1.1rem;color:var(--soft);font-size:1.05rem;line-height:1.5}
@@ -136,8 +134,8 @@ dialog button{position:fixed;top:1rem;right:1rem;padding:.65rem 1.1rem;border:0;
     <div class="compare">
       <figure class="bad">
         <div class="shot">
-          <img src="assets/before-lazy-ai.webp" width="1000" height="1250" loading="lazy" alt="A cluttered, over-processed AI-style food menu, crossed out with a red X">
-          <svg class="cross" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" style="stroke-width:20px" d="M4 3 97 98M96 4 3 97"/></svg>
+          <img src="assets/before-lazy-ai.webp" width="1000" height="1250" loading="lazy" alt="A cluttered, over-processed AI-style food menu, marked as wrong">
+          <svg class="tick" viewBox="0 0 96 96" role="img" aria-label="Wrong mark"><circle cx="48" cy="48" r="46" fill="#f0384e"/><path d="M32 32 64 64M64 32 32 64" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>
         </div>
       </figure>
       <figure class="good">
@@ -156,7 +154,7 @@ dialog button{position:fixed;top:1rem;right:1rem;padding:.65rem 1.1rem;border:0;
   <section class="growth">
     <div>
       <h2>Organic growth and reach 📈</h2>
-      <p class="lead">2.8 million Instagram views and 452.7K viewers between November 10 and December 16, 2026. Views rose 414.3% and viewers rose 372.7%.</p>
+      <p class="lead">Bot accounts will not improve your following long-term</p>
       <figure class="insights"><button class="zoom" type="button" data-full="assets/instagram-insights.webp" data-wide aria-label="Enlarge the Instagram insights"><img src="assets/instagram-insights.webp" width="1537" height="811" loading="lazy" alt="Instagram insights for November 10 to December 16, 2026: 2.8M views, up 414.3%, and 452.7K viewers, up 372.7%"></button></figure>
     </div>
     <figure class="phone">
